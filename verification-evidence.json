@@ -1,0 +1,994 @@
+{
+ "states": {
+  "A_full": {
+   "diag": {
+    "errors": [],
+    "resourceHosts": {
+     "127.0.0.1": 4
+    },
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "kpi": {
+     "revenue": "¥9,187,488.90",
+     "orders": "239,514",
+     "aov": "¥38.36",
+     "margin": "62.2%",
+     "refund": "0.7%",
+     "mom": "—"
+    },
+    "counts": {
+     "storeChips": 6,
+     "heatRows": 6,
+     "heatCells": 30,
+     "topSku": 5,
+     "targetRows": 6,
+     "detailRows": 72,
+     "trendSvg": 1,
+     "emptyBlocks": 0
+    },
+    "texts": {
+     "topSkuFirst": "海盐芝士欧包",
+     "topSkuFirstVal": "¥1,502,308.07",
+     "heatS01Bread": "60.4万",
+     "targetMet": 2,
+     "targetMiss": 4
+    },
+    "summary": "当前查看：全部门店 · 2025 年 1月至 12月",
+    "csvLines": 73,
+    "csvHead": "月份,门店,订单数,营业额(元),客单价(元),毛利率,退款率"
+   },
+   "expected": {
+    "revenue": "¥9,187,488.90",
+    "orders": "239,514",
+    "aov": "¥38.36",
+    "margin": "62.2%",
+    "refund": "0.7%",
+    "mom": "—",
+    "mom_sub": "上期超出 2025 年数据范围",
+    "mom_null": true,
+    "target_met": 2,
+    "target_miss": 4,
+    "detail_rows": 72,
+    "heat_rows": 6,
+    "heat_cells": 30,
+    "target_rows": 6,
+    "csv_lines": 73
+   }
+  },
+  "B_filtered": {
+   "diag": {
+    "errors": [],
+    "resourceHosts": {
+     "127.0.0.1": 4
+    },
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "kpi": {
+     "revenue": "¥1,228,648.60",
+     "orders": "30,669",
+     "aov": "¥40.06",
+     "margin": "62.2%",
+     "refund": "0.6%",
+     "mom": "—"
+    },
+    "counts": {
+     "storeChips": 6,
+     "heatRows": 2,
+     "heatCells": 10,
+     "topSku": 5,
+     "targetRows": 2,
+     "detailRows": 8,
+     "trendSvg": 1,
+     "emptyBlocks": 0
+    },
+    "texts": {
+     "topSkuFirst": "海盐芝士欧包",
+     "topSkuFirstVal": "¥217,835.63",
+     "heatS01Bread": "20.6万",
+     "targetMet": 0,
+     "targetMiss": 2
+    },
+    "summary": "当前查看：南门店、万象店 · 2025 年 3月至 6月",
+    "csvLines": 9,
+    "csvHead": "月份,门店,订单数,营业额(元),客单价(元),毛利率,退款率"
+   },
+   "expected": {
+    "revenue": "¥1,228,648.60",
+    "orders": "30,669",
+    "aov": "¥40.06",
+    "margin": "62.2%",
+    "refund": "0.6%",
+    "mom": "—",
+    "mom_sub": "上期超出 2025 年数据范围",
+    "mom_null": true,
+    "target_met": 0,
+    "target_miss": 2,
+    "detail_rows": 8,
+    "heat_rows": 2,
+    "heat_cells": 10,
+    "target_rows": 2,
+    "csv_lines": 9
+   }
+  },
+  "C_empty": {
+   "diag": {
+    "errors": [],
+    "resourceHosts": {
+     "127.0.0.1": 4
+    },
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "kpi": {
+     "revenue": "¥0.00",
+     "orders": "0",
+     "aov": "—",
+     "margin": "—",
+     "refund": "—",
+     "mom": "-100.0%"
+    },
+    "counts": {
+     "storeChips": 6,
+     "heatRows": 0,
+     "heatCells": 0,
+     "topSku": 0,
+     "targetRows": 1,
+     "detailRows": 2,
+     "trendSvg": 0,
+     "emptyBlocks": 3
+    },
+    "texts": {
+     "topSkuFirst": "",
+     "topSkuFirstVal": "",
+     "heatS01Bread": "",
+     "targetMet": 0,
+     "targetMiss": 1
+    },
+    "summary": "当前查看：大学城店 · 2025 年 7月至 8月",
+    "csvLines": 3,
+    "csvHead": "月份,门店,订单数,营业额(元),客单价(元),毛利率,退款率"
+   },
+   "expected": {
+    "revenue": "¥0.00",
+    "orders": "0",
+    "aov": "—",
+    "margin": "—",
+    "refund": "—",
+    "mom": "-100.0%",
+    "mom_sub": "上期 ¥230,324.56",
+    "mom_null": false,
+    "target_met": 0,
+    "target_miss": 1,
+    "detail_rows": 2,
+    "heat_rows": 0,
+    "heat_cells": 0,
+    "target_rows": 1,
+    "csv_lines": 3
+   }
+  },
+  "D_mom": {
+   "diag": {
+    "errors": [],
+    "resourceHosts": {
+     "127.0.0.1": 4
+    },
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "kpi": {
+     "revenue": "¥627,625.36",
+     "orders": "15,559",
+     "aov": "¥40.34",
+     "margin": "62.2%",
+     "refund": "0.7%",
+     "mom": "-2.4%"
+    },
+    "counts": {
+     "storeChips": 6,
+     "heatRows": 2,
+     "heatCells": 10,
+     "topSku": 5,
+     "targetRows": 2,
+     "detailRows": 4,
+     "trendSvg": 1,
+     "emptyBlocks": 0
+    },
+    "texts": {
+     "topSkuFirst": "冷萃美式",
+     "topSkuFirstVal": "¥118,828.57",
+     "heatS01Bread": "9.9万",
+     "targetMet": 0,
+     "targetMiss": 2
+    },
+    "summary": "当前查看：南门店、万象店 · 2025 年 7月至 8月",
+    "csvLines": 5,
+    "csvHead": "月份,门店,订单数,营业额(元),客单价(元),毛利率,退款率"
+   },
+   "expected": {
+    "revenue": "¥627,625.36",
+    "orders": "15,559",
+    "aov": "¥40.34",
+    "margin": "62.2%",
+    "refund": "0.7%",
+    "mom": "-2.4%",
+    "mom_sub": "上期 ¥643,295.85",
+    "mom_null": false,
+    "target_met": 0,
+    "target_miss": 2,
+    "detail_rows": 4,
+    "heat_rows": 2,
+    "heat_cells": 10,
+    "target_rows": 2,
+    "csv_lines": 5
+   }
+  },
+  "E_single_month": {
+   "diag": {
+    "errors": [],
+    "resourceHosts": {
+     "127.0.0.1": 4
+    },
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "kpi": {
+     "revenue": "¥156,743.49",
+     "orders": "4,120",
+     "aov": "¥38.04",
+     "margin": "62.3%",
+     "refund": "0.8%",
+     "mom": "+20.7%"
+    },
+    "counts": {
+     "storeChips": 6,
+     "heatRows": 1,
+     "heatCells": 5,
+     "topSku": 5,
+     "targetRows": 1,
+     "detailRows": 1,
+     "trendSvg": 1,
+     "emptyBlocks": 0
+    },
+    "texts": {
+     "topSkuFirst": "海盐芝士欧包",
+     "topSkuFirstVal": "¥25,087.51",
+     "heatS01Bread": "",
+     "targetMet": 1,
+     "targetMiss": 0
+    },
+    "summary": "当前查看：高新店 · 2025 年 12月至 12月",
+    "csvLines": 2,
+    "csvHead": "月份,门店,订单数,营业额(元),客单价(元),毛利率,退款率"
+   },
+   "expected": {
+    "revenue": "¥156,743.49",
+    "orders": "4,120",
+    "aov": "¥38.04",
+    "margin": "62.3%",
+    "refund": "0.8%",
+    "mom": "+20.7%",
+    "mom_sub": "上期 ¥129,854.62",
+    "mom_null": false,
+    "target_met": 1,
+    "target_miss": 0,
+    "detail_rows": 1,
+    "heat_rows": 1,
+    "heat_cells": 5,
+    "target_rows": 1,
+    "csv_lines": 2
+   }
+  }
+ },
+ "interactions": {
+  "chip_toggle": {
+   "revenue_after_deselect_S05": "¥8,046,528.43",
+   "expected": "¥8,046,528.43",
+   "aria_pressed": "false",
+   "ok": true
+  },
+  "month_select": {
+   "revenue": "¥2,597,698.42",
+   "expected": "¥2,597,698.42",
+   "detail_rows": 20,
+   "ok": true
+  },
+  "reset": {
+   "revenue": "¥9,187,488.90",
+   "expected": "¥9,187,488.90",
+   "ok": true
+  },
+  "csv": {
+   "lines": 73,
+   "head_ok": true,
+   "first_row": [
+    "2025-01",
+    "南门店",
+    "4441",
+    "174450.12",
+    "39.28",
+    "62.2%",
+    "0.8%"
+   ],
+   "ok": true
+  },
+  "tooltip": {
+   "tip": {
+    "hidden": false,
+    "text": "南门店 · 欧包 · ¥604,241.55"
+   },
+   "ok": true
+  }
+ },
+ "screenshots": {
+  "shot_1440.png": {
+   "width": 1440,
+   "height": 900,
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "gray_stddev": 44.51,
+   "rendered": true
+  },
+  "shot_768.png": {
+   "width": 768,
+   "height": 1024,
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "gray_stddev": 44.76,
+   "rendered": true
+  },
+  "shot_390.png": {
+   "width": 390,
+   "height": 844,
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "gray_stddev": 41.46,
+   "rendered": true
+  }
+ },
+ "checks": [
+  {
+   "name": "layout: all 28 required paths exist",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "data: daily rows == 2190",
+   "ok": true,
+   "detail": "2190"
+  },
+  {
+   "name": "data: category_monthly rows == 360",
+   "ok": true,
+   "detail": "360"
+  },
+  {
+   "name": "data: sku_monthly rows == 720",
+   "ok": true,
+   "detail": "720"
+  },
+  {
+   "name": "data: revenue totals agree across the 3 files",
+   "ok": true,
+   "detail": "(918748890, 918748890, 918748890)"
+  },
+  {
+   "name": "data: 72 store-months reconcile daily=category=sku",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "data: S05 closed in Jul-Aug (zero revenue rows exist)",
+   "ok": true,
+   "detail": "62"
+  },
+  {
+   "name": "data.js mirrors CSV counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "data.js mirrors CSV revenue total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "static: solution has zero http(s) references",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A_full no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A_full no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A_full kpi.revenue",
+   "ok": true,
+   "detail": "('¥9,187,488.90', '¥9,187,488.90')"
+  },
+  {
+   "name": "A_full kpi.orders",
+   "ok": true,
+   "detail": "('239,514', '239,514')"
+  },
+  {
+   "name": "A_full kpi.aov",
+   "ok": true,
+   "detail": "('¥38.36', '¥38.36')"
+  },
+  {
+   "name": "A_full kpi.margin",
+   "ok": true,
+   "detail": "('62.2%', '62.2%')"
+  },
+  {
+   "name": "A_full kpi.refund",
+   "ok": true,
+   "detail": "('0.7%', '0.7%')"
+  },
+  {
+   "name": "A_full kpi.mom is —",
+   "ok": true,
+   "detail": "—"
+  },
+  {
+   "name": "A_full heat rows/cells",
+   "ok": true,
+   "detail": "{'storeChips': 6, 'heatRows': 6, 'heatCells': 30, 'topSku': 5, 'targetRows': 6, 'detailRows': 72, 'trendSvg': 1, 'emptyBlocks': 0}"
+  },
+  {
+   "name": "A_full target rows",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "name": "A_full detail rows",
+   "ok": true,
+   "detail": "(72, 72)"
+  },
+  {
+   "name": "A_full top sku count",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "name": "A_full empty blocks",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "A_full trend svg present iff data",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "A_full store chips == 6",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "name": "A_full targets met/miss badges",
+   "ok": true,
+   "detail": "{'topSkuFirst': '海盐芝士欧包', 'topSkuFirstVal': '¥1,502,308.07', 'heatS01Bread': '60.4万', 'targetMet': 2, 'targetMiss': 4}"
+  },
+  {
+   "name": "A_full csv line count",
+   "ok": true,
+   "detail": "(73, 73)"
+  },
+  {
+   "name": "A_full top sku #1 name",
+   "ok": true,
+   "detail": "('海盐芝士欧包', '海盐芝士欧包')"
+  },
+  {
+   "name": "A_full top sku #1 revenue",
+   "ok": true,
+   "detail": "('¥1,502,308.07', '¥1,502,308.07')"
+  },
+  {
+   "name": "A_full heat cell S01/欧包",
+   "ok": true,
+   "detail": "('60.4万', '60.4万')"
+  },
+  {
+   "name": "A_full no horizontal overflow (1440)",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "A_full mom sub text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B_filtered no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B_filtered no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B_filtered kpi.revenue",
+   "ok": true,
+   "detail": "('¥1,228,648.60', '¥1,228,648.60')"
+  },
+  {
+   "name": "B_filtered kpi.orders",
+   "ok": true,
+   "detail": "('30,669', '30,669')"
+  },
+  {
+   "name": "B_filtered kpi.aov",
+   "ok": true,
+   "detail": "('¥40.06', '¥40.06')"
+  },
+  {
+   "name": "B_filtered kpi.margin",
+   "ok": true,
+   "detail": "('62.2%', '62.2%')"
+  },
+  {
+   "name": "B_filtered kpi.refund",
+   "ok": true,
+   "detail": "('0.6%', '0.6%')"
+  },
+  {
+   "name": "B_filtered kpi.mom is —",
+   "ok": true,
+   "detail": "—"
+  },
+  {
+   "name": "B_filtered heat rows/cells",
+   "ok": true,
+   "detail": "{'storeChips': 6, 'heatRows': 2, 'heatCells': 10, 'topSku': 5, 'targetRows': 2, 'detailRows': 8, 'trendSvg': 1, 'emptyBlocks': 0}"
+  },
+  {
+   "name": "B_filtered target rows",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "name": "B_filtered detail rows",
+   "ok": true,
+   "detail": "(8, 8)"
+  },
+  {
+   "name": "B_filtered top sku count",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "name": "B_filtered empty blocks",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "B_filtered trend svg present iff data",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "B_filtered store chips == 6",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "name": "B_filtered targets met/miss badges",
+   "ok": true,
+   "detail": "{'topSkuFirst': '海盐芝士欧包', 'topSkuFirstVal': '¥217,835.63', 'heatS01Bread': '20.6万', 'targetMet': 0, 'targetMiss': 2}"
+  },
+  {
+   "name": "B_filtered csv line count",
+   "ok": true,
+   "detail": "(9, 9)"
+  },
+  {
+   "name": "B_filtered top sku #1 name",
+   "ok": true,
+   "detail": "('海盐芝士欧包', '海盐芝士欧包')"
+  },
+  {
+   "name": "B_filtered top sku #1 revenue",
+   "ok": true,
+   "detail": "('¥217,835.63', '¥217,835.63')"
+  },
+  {
+   "name": "B_filtered heat cell S01/欧包",
+   "ok": true,
+   "detail": "('20.6万', '20.6万')"
+  },
+  {
+   "name": "B_filtered no horizontal overflow (1440)",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "B_filtered mom sub text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C_empty no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "C_empty no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "C_empty kpi.revenue",
+   "ok": true,
+   "detail": "('¥0.00', '¥0.00')"
+  },
+  {
+   "name": "C_empty kpi.orders",
+   "ok": true,
+   "detail": "('0', '0')"
+  },
+  {
+   "name": "C_empty kpi.aov",
+   "ok": true,
+   "detail": "('—', '—')"
+  },
+  {
+   "name": "C_empty kpi.margin",
+   "ok": true,
+   "detail": "('—', '—')"
+  },
+  {
+   "name": "C_empty kpi.refund",
+   "ok": true,
+   "detail": "('—', '—')"
+  },
+  {
+   "name": "C_empty kpi.mom",
+   "ok": true,
+   "detail": "('-100.0%', '-100.0%')"
+  },
+  {
+   "name": "C_empty heat rows/cells",
+   "ok": true,
+   "detail": "{'storeChips': 6, 'heatRows': 0, 'heatCells': 0, 'topSku': 0, 'targetRows': 1, 'detailRows': 2, 'trendSvg': 0, 'emptyBlocks': 3}"
+  },
+  {
+   "name": "C_empty target rows",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "C_empty detail rows",
+   "ok": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "name": "C_empty top sku count",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "C_empty empty blocks",
+   "ok": true,
+   "detail": "(3, 3)"
+  },
+  {
+   "name": "C_empty trend svg present iff data",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "C_empty store chips == 6",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "name": "C_empty targets met/miss badges",
+   "ok": true,
+   "detail": "{'topSkuFirst': '', 'topSkuFirstVal': '', 'heatS01Bread': '', 'targetMet': 0, 'targetMiss': 1}"
+  },
+  {
+   "name": "C_empty csv line count",
+   "ok": true,
+   "detail": "(3, 3)"
+  },
+  {
+   "name": "C_empty no horizontal overflow (1440)",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "C_empty mom sub text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D_mom no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "D_mom no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "D_mom kpi.revenue",
+   "ok": true,
+   "detail": "('¥627,625.36', '¥627,625.36')"
+  },
+  {
+   "name": "D_mom kpi.orders",
+   "ok": true,
+   "detail": "('15,559', '15,559')"
+  },
+  {
+   "name": "D_mom kpi.aov",
+   "ok": true,
+   "detail": "('¥40.34', '¥40.34')"
+  },
+  {
+   "name": "D_mom kpi.margin",
+   "ok": true,
+   "detail": "('62.2%', '62.2%')"
+  },
+  {
+   "name": "D_mom kpi.refund",
+   "ok": true,
+   "detail": "('0.7%', '0.7%')"
+  },
+  {
+   "name": "D_mom kpi.mom",
+   "ok": true,
+   "detail": "('-2.4%', '-2.4%')"
+  },
+  {
+   "name": "D_mom heat rows/cells",
+   "ok": true,
+   "detail": "{'storeChips': 6, 'heatRows': 2, 'heatCells': 10, 'topSku': 5, 'targetRows': 2, 'detailRows': 4, 'trendSvg': 1, 'emptyBlocks': 0}"
+  },
+  {
+   "name": "D_mom target rows",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "name": "D_mom detail rows",
+   "ok": true,
+   "detail": "(4, 4)"
+  },
+  {
+   "name": "D_mom top sku count",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "name": "D_mom empty blocks",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "D_mom trend svg present iff data",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "D_mom store chips == 6",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "name": "D_mom targets met/miss badges",
+   "ok": true,
+   "detail": "{'topSkuFirst': '冷萃美式', 'topSkuFirstVal': '¥118,828.57', 'heatS01Bread': '9.9万', 'targetMet': 0, 'targetMiss': 2}"
+  },
+  {
+   "name": "D_mom csv line count",
+   "ok": true,
+   "detail": "(5, 5)"
+  },
+  {
+   "name": "D_mom top sku #1 name",
+   "ok": true,
+   "detail": "('冷萃美式', '冷萃美式')"
+  },
+  {
+   "name": "D_mom top sku #1 revenue",
+   "ok": true,
+   "detail": "('¥118,828.57', '¥118,828.57')"
+  },
+  {
+   "name": "D_mom heat cell S01/欧包",
+   "ok": true,
+   "detail": "('9.9万', '9.9万')"
+  },
+  {
+   "name": "D_mom no horizontal overflow (1440)",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "D_mom mom sub text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E_single_month no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "E_single_month no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "E_single_month kpi.revenue",
+   "ok": true,
+   "detail": "('¥156,743.49', '¥156,743.49')"
+  },
+  {
+   "name": "E_single_month kpi.orders",
+   "ok": true,
+   "detail": "('4,120', '4,120')"
+  },
+  {
+   "name": "E_single_month kpi.aov",
+   "ok": true,
+   "detail": "('¥38.04', '¥38.04')"
+  },
+  {
+   "name": "E_single_month kpi.margin",
+   "ok": true,
+   "detail": "('62.3%', '62.3%')"
+  },
+  {
+   "name": "E_single_month kpi.refund",
+   "ok": true,
+   "detail": "('0.8%', '0.8%')"
+  },
+  {
+   "name": "E_single_month kpi.mom",
+   "ok": true,
+   "detail": "('+20.7%', '+20.7%')"
+  },
+  {
+   "name": "E_single_month heat rows/cells",
+   "ok": true,
+   "detail": "{'storeChips': 6, 'heatRows': 1, 'heatCells': 5, 'topSku': 5, 'targetRows': 1, 'detailRows': 1, 'trendSvg': 1, 'emptyBlocks': 0}"
+  },
+  {
+   "name": "E_single_month target rows",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "E_single_month detail rows",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "name": "E_single_month top sku count",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "name": "E_single_month empty blocks",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "E_single_month trend svg present iff data",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "E_single_month store chips == 6",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "name": "E_single_month targets met/miss badges",
+   "ok": true,
+   "detail": "{'topSkuFirst': '海盐芝士欧包', 'topSkuFirstVal': '¥25,087.51', 'heatS01Bread': '', 'targetMet': 1, 'targetMiss': 0}"
+  },
+  {
+   "name": "E_single_month csv line count",
+   "ok": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "name": "E_single_month top sku #1 name",
+   "ok": true,
+   "detail": "('海盐芝士欧包', '海盐芝士欧包')"
+  },
+  {
+   "name": "E_single_month top sku #1 revenue",
+   "ok": true,
+   "detail": "('¥25,087.51', '¥25,087.51')"
+  },
+  {
+   "name": "E_single_month no horizontal overflow (1440)",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "E_single_month mom sub text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "interaction: chip toggle updates KPI + aria-pressed",
+   "ok": true,
+   "detail": "{'revenue_after_deselect_S05': '¥8,046,528.43', 'expected': '¥8,046,528.43', 'aria_pressed': 'false', 'ok': True}"
+  },
+  {
+   "name": "interaction: month selects re-render (revenue + rows)",
+   "ok": true,
+   "detail": "{'revenue': '¥2,597,698.42', 'expected': '¥2,597,698.42', 'detail_rows': 20, 'ok': True}"
+  },
+  {
+   "name": "interaction: reset restores full-year all-store state",
+   "ok": true,
+   "detail": "{'revenue': '¥9,187,488.90', 'expected': '¥9,187,488.90', 'ok': True}"
+  },
+  {
+   "name": "interaction: exported CSV structure/row",
+   "ok": true,
+   "detail": "{'lines': 73, 'head_ok': True, 'first_row': ['2025-01', '南门店', '4441', '174450.12', '39.28', '62.2%', '0.8%'], 'ok': True}"
+  },
+  {
+   "name": "interaction: tooltip appears with cell text",
+   "ok": true,
+   "detail": "{'tip': {'hidden': False, 'text': '南门店 · 欧包 · ¥604,241.55'}, 'ok': True}"
+  },
+  {
+   "name": "viewport 1440x900: no horizontal overflow",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "viewport 1440x900: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((1440, 900), 44.51)"
+  },
+  {
+   "name": "viewport 768x1024: no horizontal overflow",
+   "ok": true,
+   "detail": "(768, 768)"
+  },
+  {
+   "name": "viewport 768x1024: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((768, 1024), 44.76)"
+  },
+  {
+   "name": "viewport 390x844: no horizontal overflow",
+   "ok": true,
+   "detail": "(390, 390)"
+  },
+  {
+   "name": "viewport 390x844: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((390, 844), 41.46)"
+  }
+ ],
+ "summary": {
+  "total": 127,
+  "passed": 127,
+  "failed": 0,
+  "all_passed": true
+ },
+ "environment": {
+  "python": "3.13.14",
+  "browser": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "seed": 20261228,
+  "evidence_note": "browser checks run over http://127.0.0.1:8099 (solution/ as docroot)"
+ }
+}

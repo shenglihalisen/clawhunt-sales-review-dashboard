@@ -1,0 +1,36 @@
+{
+  "currency": "CNY",
+  "unit": "cents",
+  "stores": [
+    {
+      "store_id": "S01",
+      "store": "南门店",
+      "target_revenue_cents": 208400000
+    },
+    {
+      "store_id": "S02",
+      "store": "高新店",
+      "target_revenue_cents": 158120000
+    },
+    {
+      "store_id": "S03",
+      "store": "万象店",
+      "target_revenue_cents": 180660000
+    },
+    {
+      "store_id": "S04",
+      "store": "滨江店",
+      "target_revenue_cents": 147710000
+    },
+    {
+      "store_id": "S05",
+      "store": "大学城店",
+      "target_revenue_cents": 106110000
+    },
+    {
+      "store_id": "S06",
+      "store": "机场店",
+      "target_revenue_cents": 123500000
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>麦田与海 · 2025 年度销售复盘看板</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">麦</span>
+        <div>
+          <h1>麦田与海 · 2025 年度销售复盘</h1>
+          <p class="subtitle">社区烘焙连锁 · 6 家门店 · 5 大品类 · 10 款单品 · 数据区间 2025-01-01 至 2025-12-31</p>
+        </div>
+      </div>
+      <span class="pill" id="data-badge">模拟数据 · 非真实经营数据</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="panel filters" aria-label="筛选条件">
+      <div class="filter-row">
+        <div class="filter-group" role="group" aria-label="门店筛选">
+          <span class="filter-label" id="lbl-stores">门店</span>
+          <div class="chips" id="store-chips" aria-labelledby="lbl-stores"></div>
+          <button type="button" class="linkbtn" id="btn-all-stores">全选</button>
+        </div>
+      </div>
+      <div class="filter-row">
+        <div class="filter-group">
+          <label class="filter-label" for="sel-from">起始月</label>
+          <select id="sel-from" aria-label="起始月份"></select>
+          <label class="filter-label" for="sel-to">结束月</label>
+          <select id="sel-to" aria-label="结束月份"></select>
+          <button type="button" class="btn ghost" id="btn-reset">重置筛选</button>
+          <button type="button" class="btn" id="export-csv">导出当前明细 CSV</button>
+        </div>
+        <p class="summary" id="filter-summary" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="kpis" id="kpis" aria-label="核心指标">
+      <article class="kpi">
+        <span class="kpi-label">总营收</span>
+        <strong class="kpi-value" id="kpi-revenue">—</strong>
+        <span class="kpi-sub" id="kpi-revenue-sub">—</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">订单数</span>
+        <strong class="kpi-value" id="kpi-orders">—</strong>
+        <span class="kpi-sub" id="kpi-orders-sub">—</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">客单价</span>
+        <strong class="kpi-value" id="kpi-aov">—</strong>
+        <span class="kpi-sub">营收 ÷ 订单数</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">毛利率</span>
+        <strong class="kpi-value" id="kpi-margin">—</strong>
+        <span class="kpi-sub">(营收 − 成本) ÷ 营收</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">退款率</span>
+        <strong class="kpi-value" id="kpi-refund">—</strong>
+        <span class="kpi-sub">退款单 ÷ 订单数</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">营收环比</span>
+        <strong class="kpi-value" id="kpi-mom">—</strong>
+        <span class="kpi-sub" id="kpi-mom-sub">对比紧邻等长前一期</span>
+      </article>
+    </section>
+
+    <section class="grid">
+      <article class="card span-7" id="card-trend">
+        <header class="card-head">
+          <h2>月度营收与订单趋势</h2>
+          <span class="hint">折线 = 营收 · 柱 = 订单数</span>
+        </header>
+        <div class="chart" id="trend" role="img" aria-label="月度营收与订单趋势图"></div>
+      </article>
+
+      <article class="card span-5" id="card-heat">
+        <header class="card-head">
+          <h2>门店 × 品类 营收热力</h2>
+          <span class="hint">颜色越深营收越高</span>
+        </header>
+        <div class="chart" id="heatmap"></div>
+        <div class="heat-legend" id="heat-legend" aria-hidden="true"></div>
+      </article>
+
+      <article class="card span-6" id="card-top">
+        <header class="card-head">
+          <h2>Top 5 单品（按营收）</h2>
+          <span class="hint">金额为筛选区间内合计</span>
+        </header>
+        <ol class="bars" id="topsku"></ol>
+      </article>
+
+      <article class="card span-6" id="card-targets">
+        <header class="card-head">
+          <h2>门店目标达成</h2>
+          <span class="hint">目标按所选月份占全年比例折算</span>
+        </header>
+        <div class="targets" id="targets"></div>
+      </article>
+
+      <article class="card span-12" id="card-detail">
+        <header class="card-head">
+          <h2>月度明细</h2>
+          <span class="hint">当前筛选条件下的门店 × 月份汇总</span>
+        </header>
+        <div class="table-wrap">
+          <table id="detail-table">
+            <thead>
+              <tr>
+                <th scope="col">月份</th>
+                <th scope="col">门店</th>
+                <th scope="col" class="num">订单数</th>
+                <th scope="col" class="num">营业额</th>
+                <th scope="col" class="num">客单价</th>
+                <th scope="col" class="num">毛利率</th>
+                <th scope="col" class="num">退款率</th>
+              </tr>
+            </thead>
+            <tbody id="detail-body"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>麦田与海 · 2025 年度销售复盘看板 — 演示题参考实现。全部数据为合成模拟数据（seed 20261228），不代表任何真实门店经营情况。</p>
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
