@@ -2,6 +2,8 @@
 
 ![首屏截图](evidence/shot_1440.png)
 
+![768px](evidence/shot_768.png) · ![390px](evidence/shot_390.png)
+
 
 一家虚构烘焙连锁的年度复盘看板：6 家门店、5 大品类、10 款单品，全年 365 天的销售。按门店多选、月份区间筛选，KPI、趋势、热力矩阵、Top 5 单品、门店目标达成和明细表全都跟着联动。
 
@@ -36,6 +38,8 @@
 - 金额全部以「分」存整数，汇总完再格式化，避免浮点误差。
 - 图表是手写内联 SVG，没有图表库；`file://` 直接打开也能用（数据打包在 `data.js`）。
 - 数据由 `tools/gen_data.py` 合成；改完数据要跑 `tools/build_data_js.py` 重新打包。
+
+> 逐条验收自查：[ACCEPTANCE.md](ACCEPTANCE.md)
 
 ## 已知边界
 
