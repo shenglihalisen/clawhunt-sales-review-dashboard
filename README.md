@@ -24,7 +24,7 @@
 
 | 项 | 结果 |
 |---|---|
-| `python tools/verify.py` | 132/132 |
+| `python tools/verify.py` | 135/135 |
 | 全量筛选（6 店 × 1–12 月） | 总营收 ¥9,187,488.90；订单 239,514；客单价 ¥38.36；毛利率 62.2%；退款率 0.7% |
 | Top 1 单品 | 海盐芝士欧包 ¥1,502,308.07 |
 | 目标达成 | 2 家达成（S02 103.1%、S05 107.5%），4 家未达成 |
@@ -49,4 +49,4 @@ MIT。合成数据。详见 `PROVENANCE.md`。
 
 ---
 
-**English.** An annual sales review dashboard for a fictional bakery chain: 6 stores, 5 categories, 10 SKUs, 365 days of synthetic sales. Filter by stores and a month range; KPIs, monthly trend (dual axis), store × category heatmap, Top-5 products, store target progress and a detail table with CSV export all update together. Amounts are kept in integer cents; charts are hand-written inline SVG. `python tools/verify.py` runs 132 checks across data recomputation, five UI states, five interactions and three viewports. MIT.
+**English.** An annual sales review dashboard for a fictional bakery chain: 6 stores, 5 categories, 10 SKUs, 365 days of synthetic sales. Filter by stores and a month range; KPIs, monthly trend (dual axis), store × category heatmap, Top-5 products, store target progress and a detail table with CSV export all update together. Amounts are kept in integer cents; charts are hand-written inline SVG. `python tools/verify.py` runs 135 checks across data recomputation, five UI states, five interactions and three viewports. MIT.

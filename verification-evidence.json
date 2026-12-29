@@ -1002,11 +1002,26 @@
    "name": "docs: README has a known-limits section",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "markup: <html lang> and viewport meta present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "markup: no inline onclick handlers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a11y: every control stays in the tab order",
+   "ok": true,
+   "detail": ""
   }
  ],
  "summary": {
-  "total": 132,
-  "passed": 132,
+  "total": 135,
+  "passed": 135,
   "failed": 0,
   "all_passed": true
  },
