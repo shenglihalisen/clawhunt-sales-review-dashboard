@@ -210,3 +210,7 @@ table#detail-table tbody tr:hover { background: #fdfaf6; }
   table.heat td.heat-cell { font-size: 11px; padding: 7px 0; }
   .footer { padding: 10px 14px 24px; }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}

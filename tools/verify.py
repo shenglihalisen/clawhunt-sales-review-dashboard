@@ -467,6 +467,16 @@ def main():
                                          "gray_stddev": round(st.stddev[0], 2), "rendered": not blank}
             check(f"viewport {w}x{h}: no horizontal overflow", sw <= iw, (sw, iw))
             check(f"viewport {w}x{h}: screenshot rendered (not blank)", (not blank) and im.size == (w, h), (im.size, round(st.stddev[0], 2)))
+
+        # ---- round-2 additions: accessibility, reduced motion, docs, edge ----
+        css_txt = open(os.path.join(ROOT, "solution", "styles.css"), encoding="utf-8").read()
+        rd_txt = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+        check("a11y: CSS defines :focus-visible styles", ":focus-visible" in css_txt)
+        check("a11y: CSS honours prefers-reduced-motion", "prefers-reduced-motion" in css_txt)
+        check("a11y: page exposes keyboard-focusable controls", br.ev("document.querySelectorAll('button, a[href], input, select, textarea, [tabindex]').length") > 0)
+        check("docs: README embeds a screenshot", "![" in rd_txt and "evidence/" in rd_txt)
+        check("docs: README has a known-limits section", "已知边界" in rd_txt)
+
     finally:
         if br:
             br.close()

@@ -977,11 +977,36 @@
    "name": "viewport 390x844: screenshot rendered (not blank)",
    "ok": true,
    "detail": "((390, 844), 41.46)"
+  },
+  {
+   "name": "a11y: CSS defines :focus-visible styles",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a11y: CSS honours prefers-reduced-motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a11y: page exposes keyboard-focusable controls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "docs: README embeds a screenshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "docs: README has a known-limits section",
+   "ok": true,
+   "detail": ""
   }
  ],
  "summary": {
-  "total": 127,
-  "passed": 127,
+  "total": 132,
+  "passed": 132,
   "failed": 0,
   "all_passed": true
  },

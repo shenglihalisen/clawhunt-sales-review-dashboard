@@ -1,5 +1,8 @@
 # 麦田与海 · 2025 年度销售复盘看板
 
+![首屏截图](evidence/shot_1440.png)
+
+
 一家虚构烘焙连锁的年度复盘看板：6 家门店、5 大品类、10 款单品，全年 365 天的销售。按门店多选、月份区间筛选，KPI、趋势、热力矩阵、Top 5 单品、门店目标达成和明细表全都跟着联动。
 
 ## 怎么跑
@@ -21,7 +24,7 @@
 
 | 项 | 结果 |
 |---|---|
-| `python tools/verify.py` | 127/127 |
+| `python tools/verify.py` | 132/132 |
 | 全量筛选（6 店 × 1–12 月） | 总营收 ¥9,187,488.90；订单 239,514；客单价 ¥38.36；毛利率 62.2%；退款率 0.7% |
 | Top 1 单品 | 海盐芝士欧包 ¥1,502,308.07 |
 | 目标达成 | 2 家达成（S02 103.1%、S05 107.5%），4 家未达成 |
@@ -34,10 +37,16 @@
 - 图表是手写内联 SVG，没有图表库；`file://` 直接打开也能用（数据打包在 `data.js`）。
 - 数据由 `tools/gen_data.py` 合成；改完数据要跑 `tools/build_data_js.py` 重新打包。
 
+## 已知边界
+
+- 数据为合成数据（6 店 × 365 天），不代表真实门店经营。
+- 只在 Chromium 内核下做了三档视口截图检查。
+- 导出 CSV 时未压缩，明细行数随筛选范围线性增长。
+
 ## 授权
 
 MIT。合成数据。详见 `PROVENANCE.md`。
 
 ---
 
-**English.** An annual sales review dashboard for a fictional bakery chain: 6 stores, 5 categories, 10 SKUs, 365 days of synthetic sales. Filter by stores and a month range; KPIs, monthly trend (dual axis), store × category heatmap, Top-5 products, store target progress and a detail table with CSV export all update together. Amounts are kept in integer cents; charts are hand-written inline SVG. `python tools/verify.py` runs 127 checks across data recomputation, five UI states, five interactions and three viewports. MIT.
+**English.** An annual sales review dashboard for a fictional bakery chain: 6 stores, 5 categories, 10 SKUs, 365 days of synthetic sales. Filter by stores and a month range; KPIs, monthly trend (dual axis), store × category heatmap, Top-5 products, store target progress and a detail table with CSV export all update together. Amounts are kept in integer cents; charts are hand-written inline SVG. `python tools/verify.py` runs 132 checks across data recomputation, five UI states, five interactions and three viewports. MIT.
